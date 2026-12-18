@@ -1,0 +1,31 @@
+# --- PSoC Creator тимчасове ---
+# УВАГА: Generated_Source/ НЕ ігнорується навмисно — щоб проєкт
+# можна було завантажити й одразу зібрати без повторної генерації.
+codegentemp/
+Export/
+Debug/
+Release/
+*.log
+*.bak
+
+# --- Звіт (здається окремо, не в repo) ---
+*.docx
+*.pdf
+*.odt
+
+# --- Робочі/внутрішні файли (не для репозиторію) ---
+# застарілий дублікат; актуальний main.c — у Robot_P07_4000S/Design_Robot.cydsn/
+/main.c
+/LAB_CONTEXT_PSoC.txt
+/PROJECT_CONTEXT.md
+/01_СХЕМА_І_КОНФІГУРАЦІЯ.md
+/02_ЕКСПЕРИМЕНТ_І_ЗВІТ.md
+/ЗБІРКА_ПРОЄКТУ_PSoC_Creator.md
+/*.jpg
+/*.png
+/*.svg
+
+# --- Системне ---
+Thumbs.db
+Desktop.ini
+.DS_Store
